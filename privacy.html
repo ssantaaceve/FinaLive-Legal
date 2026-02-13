@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad — FinaLive</title>
+    <meta name="description"
+        content="Política de privacidad de FinaLive. Conoce cómo protegemos tus datos personales y financieros.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">Fina<span>Live</span></a>
+            <ul class="nav-links">
+                <li><a href="privacy.html" class="active">Privacidad</a></li>
+                <li><a href="terms.html">Términos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="hero">
+            <span class="hero-icon">🔒</span>
+            <h1>Política de <span>Privacidad</span></h1>
+            <p class="subtitle">Nos tomamos muy en serio la protección de tus datos. Aquí explicamos exactamente qué
+                recopilamos, por qué y cómo lo protegemos.</p>
+            <span class="effective-date">Vigente desde: 13 de febrero de 2026</span>
+        </div>
+
+        <!-- 1. Introducción -->
+        <div class="glass-card">
+            <h2><span class="section-icon">📌</span> 1. Introducción</h2>
+            <p>FinaLive ("nosotros", "nuestro" o "la app") es una aplicación de gestión financiera personal desarrollada
+                por Sergio Andrés Santa Acevedo. Esta política describe cómo recopilamos, usamos, almacenamos y
+                protegemos tu información cuando usas nuestra aplicación móvil para iOS.</p>
+            <p>Al crear una cuenta y usar FinaLive, aceptas las prácticas descritas en esta política.</p>
+        </div>
+
+        <!-- 2. Datos que recopilamos -->
+        <div class="glass-card">
+            <h2><span class="section-icon">📊</span> 2. Datos que Recopilamos</h2>
+            <p>Recopilamos únicamente la información necesaria para que la app funcione correctamente:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Dato</th>
+                        <th>Propósito</th>
+                        <th>Obligatorio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Correo electrónico</td>
+                        <td>Autenticación y recuperación de cuenta</td>
+                        <td>Sí</td>
+                    </tr>
+                    <tr>
+                        <td>Contraseña</td>
+                        <td>Acceso seguro a tu cuenta (se almacena hasheada)</td>
+                        <td>Sí</td>
+                    </tr>
+                    <tr>
+                        <td>Transacciones financieras</td>
+                        <td>Registro de gastos e ingresos (categoría, monto, fecha, descripción)</td>
+                        <td>Voluntario</td>
+                    </tr>
+                    <tr>
+                        <td>Día de inicio de ciclo</td>
+                        <td>Personalización del ciclo financiero</td>
+                        <td>Voluntario</td>
+                    </tr>
+                    <tr>
+                        <td>Intereses/preferencias</td>
+                        <td>Personalización de la experiencia</td>
+                        <td>Voluntario</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="highlight-box">
+                <p>🛡️ NO recopilamos datos bancarios reales, números de tarjeta, ni accedemos a tus cuentas bancarias.
+                    Los montos que registras son ingresados manualmente por ti.</p>
+            </div>
+        </div>
+
+        <!-- 3. Cómo usamos tus datos -->
+        <div class="glass-card">
+            <h2><span class="section-icon">⚙️</span> 3. Cómo Usamos tus Datos</h2>
+            <p>Usamos tu información exclusivamente para:</p>
+            <ul>
+                <li>Autenticar tu identidad y mantener tu sesión segura</li>
+                <li>Almacenar y mostrar las transacciones que tú registras voluntariamente</li>
+                <li>Calcular balances, generar reportes y estadísticas personales de tus finanzas</li>
+                <li>Personalizar tu ciclo financiero según tu día de pago</li>
+                <li>Enviarte recordatorios locales (solo si activas las notificaciones)</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p>✅ NO vendemos, compartimos, ni proporcionamos tus datos a terceros con fines publicitarios, de
+                    marketing ni de ningún otro tipo.</p>
+            </div>
+        </div>
+
+        <!-- 4. Almacenamiento y Seguridad -->
+        <div class="glass-card">
+            <h2><span class="section-icon">🏦</span> 4. Almacenamiento y Seguridad</h2>
+
+            <h3>Proveedor de infraestructura</h3>
+            <p>Tus datos se almacenan de forma segura en <strong>Supabase</strong>, una plataforma de base de datos en
+                la nube que utiliza:</p>
+            <ul>
+                <li><strong>PostgreSQL</strong> como motor de base de datos</li>
+                <li><strong>Encriptación en tránsito</strong> (TLS/HTTPS) para todas las comunicaciones</li>
+                <li><strong>Encriptación en reposo</strong> para los datos almacenados</li>
+                <li><strong>Row Level Security (RLS)</strong> para que solo tú puedas acceder a tus propios datos</li>
+                <li><strong>Autenticación basada en JWT</strong> para sesiones seguras</li>
+            </ul>
+
+            <h3>Contraseñas</h3>
+            <p>Tu contraseña nunca se almacena en texto plano. Se procesa mediante funciones de hash seguras (bcrypt)
+                gestionadas por Supabase Auth antes de almacenarse.</p>
+
+            <h3>Ubicación de los datos</h3>
+            <p>Los servidores de Supabase se encuentran en centros de datos seguros administrados por proveedores de
+                nube certificados (AWS). La ubicación puede variar según la región del proyecto.</p>
+        </div>
+
+        <!-- 5. Tus derechos -->
+        <div class="glass-card">
+            <h2><span class="section-icon">✊</span> 5. Tus Derechos</h2>
+            <p>Tienes control total sobre tus datos. Puedes ejercer los siguientes derechos en cualquier momento:</p>
+            <ul>
+                <li><strong>Acceso:</strong> Consultar todas las transacciones y datos de tu perfil directamente desde
+                    la app</li>
+                <li><strong>Rectificación:</strong> Modificar tu información personal y configuración del ciclo
+                    financiero</li>
+                <li><strong>Eliminación:</strong> Eliminar transacciones individuales o solicitar la eliminación
+                    completa de tu cuenta y todos tus datos</li>
+                <li><strong>Portabilidad:</strong> Solicitar una copia de tus datos en formato legible</li>
+                <li><strong>Desactivar notificaciones:</strong> Desde la sección Perfil → Notificaciones en la app</li>
+            </ul>
+
+            <div class="warning-box">
+                <p>⚠️ La eliminación de tu cuenta es permanente e irreversible. Todos tus datos (transacciones, perfil,
+                    preferencias) serán eliminados de nuestros servidores.</p>
+            </div>
+        </div>
+
+        <!-- 6. Notificaciones -->
+        <div class="glass-card">
+            <h2><span class="section-icon">🔔</span> 6. Notificaciones</h2>
+            <p>FinaLive puede enviar notificaciones locales (recordatorios) para ayudarte a registrar tus gastos
+                diarios. Estas notificaciones:</p>
+            <ul>
+                <li>Son <strong>completamente locales</strong> (se generan en tu dispositivo, no desde un servidor)</li>
+                <li>Solo se activan si tú otorgas permiso explícito</li>
+                <li>Puedes desactivarlas en cualquier momento desde Perfil → Notificaciones</li>
+                <li>No contienen información financiera personal</li>
+            </ul>
+        </div>
+
+        <!-- 7. Menores -->
+        <div class="glass-card">
+            <h2><span class="section-icon">👤</span> 7. Menores de Edad</h2>
+            <p>FinaLive no está dirigida a menores de 13 años. No recopilamos datos de menores de 13 años de forma
+                intencional. Si descubrimos que un menor de 13 años ha creado una cuenta, la eliminaremos junto con
+                todos sus datos.</p>
+            <p>Los usuarios entre 13 y 18 años deben contar con el consentimiento de un padre o tutor legal.</p>
+        </div>
+
+        <!-- 8. Terceros -->
+        <div class="glass-card">
+            <h2><span class="section-icon">🤝</span> 8. Servicios de Terceros</h2>
+            <p>FinaLive utiliza los siguientes servicios de terceros:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Servicio</th>
+                        <th>Propósito</th>
+                        <th>Política</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Supabase</td>
+                        <td>Autenticación y base de datos</td>
+                        <td><a href="https://supabase.com/privacy" target="_blank" style="color: var(--primary);">Ver
+                                política</a></td>
+                    </tr>
+                    <tr>
+                        <td>Apple (App Store)</td>
+                        <td>Distribución de la app</td>
+                        <td><a href="https://www.apple.com/legal/privacy/" target="_blank"
+                                style="color: var(--primary);">Ver política</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 9. Cambios -->
+        <div class="glass-card">
+            <h2><span class="section-icon">📝</span> 9. Cambios a esta Política</h2>
+            <p>Podemos actualizar esta política de privacidad ocasionalmente. Te notificaremos de cambios significativos
+                a través de:</p>
+            <ul>
+                <li>Una notificación dentro de la app</li>
+                <li>Actualización de la fecha de vigencia en esta página</li>
+            </ul>
+            <p>El uso continuado de la app después de publicados los cambios constituye tu aceptación de la política
+                actualizada.</p>
+        </div>
+
+        <!-- 10. Contacto -->
+        <div class="glass-card contact-card">
+            <h2 style="justify-content: center;"><span class="section-icon">📬</span> 10. Contacto</h2>
+            <p style="margin-bottom: 20px;">Si tienes preguntas sobre esta política de privacidad o deseas ejercer tus
+                derechos, contáctanos:</p>
+            <a href="mailto:soporte@finalive.app" class="email-link">soporte@finalive.app</a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 FinaLive. Todos los derechos reservados.</p>
+        <p style="margin-top: 8px;">
+            <a href="privacy.html">Privacidad</a> · <a href="terms.html">Términos</a>
+        </p>
+    </footer>
+</body>
+
+</html>
