@@ -113,20 +113,20 @@
             <p>Tus datos se almacenan de forma segura en <strong>Supabase</strong>, una plataforma de base de datos en
                 la nube que utiliza:</p>
             <ul>
-                <li><strong>PostgreSQL</strong> como motor de base de datos</li>
                 <li><strong>Encriptación en tránsito</strong> (TLS/HTTPS) para todas las comunicaciones</li>
                 <li><strong>Encriptación en reposo</strong> para los datos almacenados</li>
-                <li><strong>Row Level Security (RLS)</strong> para que solo tú puedas acceder a tus propios datos</li>
-                <li><strong>Autenticación basada en JWT</strong> para sesiones seguras</li>
+                <li><strong>Controles de acceso a nivel de base de datos</strong>, para que solo tú puedas acceder a
+                    tus propios datos</li>
+                <li><strong>Sesiones autenticadas</strong> de forma segura en cada solicitud</li>
             </ul>
 
             <h3>Contraseñas</h3>
-            <p>Tu contraseña nunca se almacena en texto plano. Se procesa mediante funciones de hash seguras (bcrypt)
-                gestionadas por Supabase Auth antes de almacenarse.</p>
+            <p>Tu contraseña nunca se almacena en texto plano. Se procesa mediante funciones de hash criptográfico
+                estándar de la industria antes de almacenarse.</p>
 
             <h3>Ubicación de los datos</h3>
             <p>Los servidores de Supabase se encuentran en centros de datos seguros administrados por proveedores de
-                nube certificados (AWS). La ubicación puede variar según la región del proyecto.</p>
+                nube certificados. La ubicación puede variar según la región del proyecto.</p>
         </div>
 
         <!-- 5. Tus derechos -->
@@ -196,6 +196,13 @@
                         <td>Apple (App Store)</td>
                         <td>Distribución de la app</td>
                         <td><a href="https://www.apple.com/legal/privacy/" target="_blank"
+                                style="color: var(--primary);">Ver política</a></td>
+                    </tr>
+                    <tr>
+                        <td>OpenAI</td>
+                        <td>Procesamiento de lenguaje natural para transcripción y categorización de gastos por voz
+                        </td>
+                        <td><a href="https://openai.com/policies/privacy-policy" target="_blank"
                                 style="color: var(--primary);">Ver política</a></td>
                     </tr>
                 </tbody>
